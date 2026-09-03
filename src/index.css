@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #102a43;
+  background: #eef7f8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --page-background: #eef7f8;
+  --surface: #ffffff;
+  --surface-muted: #f0f9ff;
+  --ink: #102a43;
+  --ink-muted: #64748b;
+  --line: #dbeafe;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e9f7f7 0%, #f8fbfc 52%, #eaf6ef 100%);
+  color: var(--ink);
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+html[data-theme='dark'] {
+  --page-background: #0b1720;
+  --surface: #142a32;
+  --surface-muted: #193640;
+  --ink: #e5f2f3;
+  --ink-muted: #9bb6bd;
+  --line: #2d515a;
+  color-scheme: dark;
+}
+html[data-theme='dark'] body { background: linear-gradient(135deg, #0b1720 0%, #10232a 52%, #10251f 100%); color: var(--ink); }
+html[data-theme='dark'] .bg-white, html[data-theme='dark'] .bg-white\/90, html[data-theme='dark'] .bg-white\/95 { background-color: var(--surface) !important; }
+html[data-theme='dark'] .bg-sky-50, html[data-theme='dark'] .bg-sky-50\/80 { background-color: var(--surface-muted) !important; }
+html[data-theme='dark'] .text-slate-950, html[data-theme='dark'] .text-slate-900, html[data-theme='dark'] .text-slate-800 { color: var(--ink) !important; }
+html[data-theme='dark'] .text-slate-700, html[data-theme='dark'] .text-slate-600, html[data-theme='dark'] .text-slate-500 { color: var(--ink-muted) !important; }
+html[data-theme='dark'] .text-slate-400 { color: #7897a0 !important; }
+html[data-theme='dark'] [class*='border-sky-'] { border-color: var(--line) !important; }
+html[data-theme='dark'] input, html[data-theme='dark'] select, html[data-theme='dark'] textarea { color: var(--ink); background-color: var(--surface-muted); border-color: var(--line); }
+html[data-theme='dark'] input::placeholder { color: #7897a0; }
+html[data-theme='dark'] .shadow-2xl, html[data-theme='dark'] .shadow-xl, html[data-theme='dark'] .shadow-lg { box-shadow: 0 24px 60px rgb(0 0 0 / 35%); }
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
